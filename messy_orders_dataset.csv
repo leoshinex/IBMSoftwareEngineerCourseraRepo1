@@ -1,0 +1,201 @@
+order_id,customer_name,email,phone,gender,birth_date,age,city,signup_date,order_date,product_category,unit_price,quantity,discount_pct,payment_method,rating,is_returned
+ORD1077,Dang Binh,binh.dang48@example.com,940515319,Male,12/24/2002,24,Hue,11/12/2023,8/11/2024,Electronics,414.22,3,20,Bank Transfer,5,N
+ORD1023,Hoang Chi,chi.hoang66@example.com,995134332,null,2/5/1971,55,Hue,4/5/2022,8/19/2023,Home,191.16,1,5,Cash on Delivery,5,No
+ORD1090,Ngo Hung,hung.ngo46@example.com,900479748,Female,5/14/1970,56,danang,8/9/2022,1/7/2025,Clothing,107.66,3,20,Credit Card,5,No
+ORD1073,Le Vy,vy.le33@example.com,907581814,Female,10/6/1973,53,Ho Chi Minh City,11/25/2022,6/5/2024,Home,273.49,2,150,Cash on Delivery,5,No
+ORD1082,Dang Nam,nam.dang41@example.com,943102786,Female,3/13/1995,31,Hue,8/30/2022,2/17/2024,Books,29.64,2,10,Bank Transfer,4,No
+ORD1141,Ngo Vy,vy.ngo93@example.com,994043898,Female,,48,Ho Chi Minh City,13-Mar-24,9/1/2025,Sports,27.82,2,5,Cash on Delivery,5,No
+ORD1080,Vo Chi,chi.vo85@example.com,944796275,Male,1/21/1990,36,Ho Chi Minh City,3/28/2022,4/24/2026,Books,26.52,4,0,Bank Transfer,5,Yes
+ORD1031,Vo Phuong,phuong.vo82@example.com,972628498,Female,9/30/2004,22,Hanoi,9/17/2024,1/6/2026,Home,251.21,5,0,Credit Card,4,No
+ORD1055,Le Minh,minh.le77@example.com,904228421,Female,8/27/1999,27,Ho Chi Minh City,2/22/2022,18/11/2022,Electronics,418.68,2,10,Cash on Delivery,4,No
+ORD1069,DANG LINH,linh.dang53@example.com,959051518,Male,6/6/2000,26,Da Nang,3/2/2024,12/17/2024,Books,30.33,5,20,Credit Card,3,No
+ORD1150,Tran Tuan,tuan.tran65@example.com,926199062,Female,8/15/1980,46,Da Nang,8/21/2023,2/5/2025, Books,37.41,4,15,Bank Transfer,4,No
+ORD1014,PHAM TUAN,tuan.pham75@example.com,N/A,FEMALE,3/11/1984,42,Hanoi,19-Jun-23,8/10/2024,Sports,183.31,2,0,E-Wallet,5,No
+ORD1048,Le Tuan,tuan.le30@example.com,974740748,Female,2/1/1977,49,Hue,6/1/2022,21/11/2024,Books,39.57,3,15,E-Wallet,5,No
+ORD1107,Tran Chi,chi.tran77@example.com,907903067,Female,7/6/1980,46,Hai Phong,1/10/2025,8/20/2025,Electronics,null,3,0,E-Wallet,4,No
+ORD1143,Do Linh,linh.do99@example.com,,M,6/13/1982,44,Hai Phong,6/21/2022,3/16/2024,Electronics,533.48,2,20,E-Wallet,5,No
+ORD1123,Vo Linh,linh.vo78@example.com,937526547,Male,11/1/1995,31,Hai Phong,5/12/2023,3/9/2025,Home,98.48,4,0,Cash on Delivery,3,Yes
+ORD1169,Hoang Hanh,dung example@mail.com,929960653,Female,3/18/1972,N/A,Can Tho,8/31/2024,6/2/2025,Books,5.71,3,0,Credit Card,-,No
+ORD1026,Tran Hung,hung.tran54@example.com,965876036,Female,6/22/1987,-5,Can Tho,4/11/2025,5/1/2025,Beauty,39.19,1,0,Bank Transfer,-1,No
+ORD1070,Dang Linh,linh.dang17@example.com,991486528,Male,3/12/1974,52,Da Nang,5/17/2024,10/19/2025,Books,5.64,3,0,Bank Transfer,4,No
+ORD1072,Pham Nam,nam.pham57@example.com,994738347,Female,9/14/1978,48,Can Tho,1/24/2024,12/18/2025,Beauty,88.72,4,20,Bank Transfer,3,No
+ORD1049,Dang Hung,hung.dang62@example.com,913695944,Female,12/26/1970,56,Da Nang,3/21/2024,12/27/2024,Electronics,-,1,10,Cash on Delivery,5,No
+ORD1081,Nguyen Hanh,-,0912-345-678,NA,3/5/1987,39,Can Tho,3/7/2025,4/9/2025,Beauty,20.58,4,0,Credit Card,3,Yes
+ORD1186,Tran Hanh,,902169797,Female,2/17/1978,999,HCM,6/5/2025,16/12/2025,Books,26.4,2,5,Bank Transfer,5,No
+ORD1042,DO HUNG,hung.do47@example.com,997703482,Male,12/3/1982,44,Hue,6/16/2024,1/6/2026,Home,54,5,20,Cash on Delivery,4,Yes
+ORD1029,Nguyen Hung,hung.nguyen80@example.com,923271937,Male,5/18/2001,25,Da Nang,6/9/2023,7/3/2025,Clothing,78.62,1,20,Credit Card,1,No
+ORD1183,Tran Dung,dung.tran64@example.com,(091) 234 5678,Female,4/2/1983,43,Da Nang,11/25/2022,2/13/2023,Beauty,48.7,2,15,-,1,No
+ORD1079,Tran Lan,chi@,966765277,Male,6/24/1986,40,Hai Phong,11/29/2024,1/15/2020,Electronics,695.31,1,5,E-Wallet,5,No
+ORD1004,LE VY,NA,932764835,Male,6/19/2004,22,Hanoi,4/25/2022,8/7/2023,Electronics,753.78,4,0,E-Wallet,4,No
+ORD1111,Ngo Khoa,khoa.ngo91@example.com,936385467,Male,12/9/1993,33,Hue,1/6/2024,11/16/2024,Books,17.59,4,5,Bank Transfer,5,No
+ORD1177,  hoang tuan ,tuan.hoang60@example.com,917099917,Male,9/23/1978,48,Hanoi,10/21/2024,2/20/2025,Sports,104.69,3,5,Cash on Delivery,4,No
+ORD1096,Pham Linh,linh.pham39@example.com,943757584,Female,11/29/1982,44,HANOI,9/7/2022,11/24/2025,Sports,142.65,4,20,E-Wallet,1,Y
+ORD1156,Nguyen Hanh,hanh.nguyen41@example.com,993040785,Male,5/25/2004,22,hanoi ,4/11/2025,12/5/2025,home ,25.51,2,0,Bank Transfer,N/A,No
+ORD1122,Vo Chi,chi.vo33@example.com,937993712,Female,9/1/1983,N/A,Can Tho,1/14/2022,4/3/2024,Books,34.46,4,20,E-Wallet,5,No
+ORD1013,Ngo Binh,binh.ngo95@example.com,980500978,Male,10/28/1993,33,Hue,11/19/2022,3/15/2023,Beauty,14.57,2,0,Cash on Delivery,5,No
+ORD1002,Ngo Quan,quan.ngo36@example.com,(091) 234 5678,Female,8/2/1974,52,Ho Chi Minh City,7/9/2022,8/25/2024,Electronics,419.23,NA,10,Bank Transfer,2,No
+ORD1007,DO LAN,lan.do98@example.com,928148932,Female,10/10/1986,40,Ho Chi Minh,11/27/2022,12/5/2025,Beauty,83.32,5,0,Credit Card,5,No
+ORD1009,  bui nam ,nam.bui67@example.com,971331509,Male,11/6/1994,32,Ho Chi Minh City,4/17/2023,8/4/2026,Clothing,15.76,1,0,E-Wallet,2,Yes
+ORD1185,Tran Dung,dung.tran98@example.com,900225579,Female,1/13/1982,44,null,7/10/2022,8/11/2024,Books,11.4,4,5,Bank Transfer,5,No
+ORD1025,Bui Son,son.bui34@example.com,934873471,Male,1/3/2002,-,HANOI,8/9/2023,12/1/2024,Books,16.75,5,0,Cash on Delivery,5,No
+ORD1064,Do Ngoc,ngoc.do91@example.com,9123,Female,11/4/1970,56,Da Nang,7/30/2024,10/17/2024,Books,25.15,5,5,Credit Card,-,No
+ORD1005,Bui Ngoc,ngoc.bui19@example.com,942388496,Female,3/5/1996,30,Ho Chi Minh City,3/28/2024,4/2/2025,Clothing,119.72,2,10,Credit Card,2,No
+ORD1056,Dang Giang,giang.dang68@example.com,911775891,Female,4/11/1990,36,Hue,10/28/2024,6/11/2025,Beauty,11.56,5,0,-,1,No
+ORD1059,Tran Chi,chi.tran12@example.com,961528098,M,3/13/1995,31,DA NANG,11/7/2023,7/14/2024,Home,119.01,4,20,E-Wallet,5,No
+ORD1127,Vo Giang,giang.vo40@example.com,-,Female,8/27/1989,37,,7/15/2024,6/6/2025,Electronics,375.2,1,0,Credit Card,3,No
+ORD1036,Nguyen Hanh,hanh.nguyen33@example.com,971167190,Female,10/21/1976,50,,11/2/2022,12/28/2025,Books,7.98,2,0,Cash on Delivery,5,No
+ORD1044,Dang Lan,lan.dang44@example.com,(091) 234 5678,Female,8/31/1976,50,Can Tho,7/3/2024,1/5/2026,Home,116.63,5,20,E-Wallet,4,No
+ORD1108,Do Giang,giang.do29@example.com,964408926,Female,12/8/1994,32,Hue,10/12/2024,11/29/2024,Books,37.96,4,20,Bank Transfer,-,No
+ORD1063,Bui Tuan,tuan.bui68@example.com,940369003,Female,7/10/1983,43,Hue,3/9/2023,12/15/2023,Books,15.13,1,0,Bank Transfer,3,No
+ORD1103,Tran Nam,nam.tran73@example.com,910883982,Male,5/19/1977,49,Hai Phong,11/3/2023,4/25/2026,Electronics,660.22,5,5,Bank Transfer,1,No
+ORD1033,Dang Khoa,khoa.dang63@example.com,983777014,Female,12/10/1979,47,Hai Phong,4/8/2024,3/17/2026,Clothing,47.15,-2,0,E-Wallet,null,Yes
+ORD1051,Bui Lan,lan.bui38@example.com,951712368,Female,5/29/1986,0,Hue,7/4/2022,9/19/2024,Electronics,348.34,1,5,E-Wallet,5,No
+ORD1040,Ngo Khoa,khoa.ngo76@example.com,904902787,Female,6/24/1982,44,Da Nang,1/7/2023,4/19/2026,Home,197.74,4,0,Bank Transfer,5,No
+ORD1148,Nguyen Quan,-,934949375, Male,7/17/1996,30,Can Tho,10/7/2024,4/25/2025,Sports,226.6,2,0,Credit Card,4,Yes
+ORD1050,Ngo Hung,hung.ngo33@example.com,921047095,Male,11/7/2002,24,Ha Noi,27-Sep-22,3/30/2023,Books,16.44,4,0,E-Wallet,4,No
+ORD1179,Dang Phuong,phuong.dang55@example.com,976008350,Female,6/15/1984,42,Da Nang,12/23/2024,7/6/2025,Electronics,657.56,2,0,Cash on Delivery,2,No
+ORD1166,Do Phuong,phuong.do88@example.com,979374160,Male,7/10/1992,34,Can Tho,3/15/2025,26/08/2026,Beauty,63.56 USD,5,0,Cash on Delivery,3,Y
+ORD1051,Bui Lan,lan.bui38@example.com,951712368,Female,5/29/1986,0,Hue,7/4/2022,9/19/2024,Electronics,348.34,1,5,E-Wallet,5,No
+ORD1116,Tran Binh,dung example@mail.com,966870021, Male,6/3/1992,NA,hanoi ,6/7/2024,3/29/2026,Books,24.8,1,10,Cash on Delivery,5,No
+ORD1005,Bui Ngoc,ngoc.bui19@example.com,942388496,Female,3/5/1996,30,Ho Chi Minh City,3/28/2024,4/2/2025,Clothing,119.72,2,10,Credit Card,2,No
+ORD1099,Le Phuong,phuong.le5@example.com,null,Female,1/14/1997,29,hanoi ,8/8/2022,6/24/2024,Books,20.9,5,10,Bank Transfer,N/A,No
+ORD1161,Tran Khoa,khoa.tran45@example.com,941006762,Female,7/28/1988,38,Hai Phong,10/6/2024,10/28/2025,Books,24.11,1,20,Cash on Delivery,3,No
+ORD1098,VO PHUONG,phuong.vo92@example.com,971208267,Male,6/2/1991,35,Hue,2/13/2023,9/23/2024,Books,14.99,1,20,Cash on Delivery,1,No
+ORD1152, HOANG HANH ,HANH.HOANG91@EXAMPLE.COM,990352135,Female,10/11/1987,39,Can Tho,11/17/2024,1/6/2025,Sports,85.23,2,0,Cash on Delivery,2,No
+ORD1137,Tran Binh,binh.tran81@example.com,970127706,Female,1/28/1979,47,danang,9/28/2022,5/21/2026,Books,10.56,3,0,Credit Card,5,No
+ORD1061,Hoang Lan,lan.hoang44@example.com,950229612,null,3/29/2003,23,Da Nang,3/4/2022,9/7/2022,Sports,139.66,4,5,Cash on Delivery,11,No
+ORD1173,Do Phuong,phuong.do3@example.com,907229034,Female,4/16/1997,29,Hanoi,9/18/2023,4/3/2025,Home,270.74,3,5,Bank Transfer,4,Yes
+ORD1112,Vo Nam,nam.vo53@example.com,909320489,Male,12/24/1995,31,Can Tho,5/5/2024,3/3/2025,Clothing,35.6,2,5,E-Wallet,4,No
+ORD1147,Pham Minh,minh.pham54@example.com,954195180,,1/17/1978,48,Da Nang,4/3/2023,22/02/2026,Electronics,865.56,1,5,E-Wallet,2,Yes
+ORD1037,Hoang Quan,quan.hoang76@example.com,964990913,Male,1/22/1998,28,Hanoi,3/9/2023,31/08/2024,Sports,34.08,2,0,Credit Card,5,TRUE
+ORD1088,Bui Phuong,phuong.bui60@example.com,935925556,Male,11/13/1975,51,Da Nang,1/29/2024,7/9/2025,Beauty,16.71,2,5,Bank Transfer,4,No
+ORD1052,PHAM DUNG,dung.pham61@example.com,909859317,Female,6/13/2001,25,Ho Chi Minh City,9/11/2023,12/25/2025,Electronics,254.83,1,0,N/A,4,Yes
+ORD1104, DO GIANG ,GIANG.DO54@EXAMPLE.COM,979087406,,6/1/1981,45,Hue,1/7/2022,3/14/2026,Clothing,75.72,1,5,Credit Card,1,No
+ORD1110,Tran Nam,nam.tran69@example.com,12345,Male,6/10/1978,48,Hanoi,4/18/2025,11/26/2025,Home,78.49,3,0,Cash on Delivery,2,No
+ORD1034,Vo Minh,minh.vo90@example.com,974443135,Female,5/13/1975,51,Ho Chi Minh City,1/2/2025,7/10/2025,Clothing,37.72,4,0,Cash on Delivery,4,No
+ORD1118,Do Chi,chi.do96@example.com,950163159,-,6/30/2004,22,Can Tho,6/11/2025,4/11/2026,Home,-,3,0,Bank Transfer,4,No
+ORD1008,Nguyen Khoa,khoa.nguyen31@example.com,991171822,Male,8/6/1999,27,Hai Phong,8/31/2024,3/16/2026,Clothing,42.83,5,5,Cash on Delivery,4,No
+ORD1019,Le Lan,lan.le90@example.com,916073375,FEMALE,9/10/1983,43,HCM,4/12/2023,7/11/2024,home ,645.02,4,0,E-Wallet,5,Yes
+ORD1084,Pham Giang,giang.pham64@example.com,905895782,Female,6/14/1997,29,Can Tho,6/26/2022,11/7/2022,Books,18.94,4,10,Credit Card,3,No
+ORD1086,Tran Linh,linh.tran33@example.com,938424981,Female,7/18/1992,34,Hai Phong,12/12/2022,4/7/2026,Beauty,20.64,5,15,Credit Card,1,No
+ORD1171,Ngo Thao,thao.ngo4@example.com,923303070,Male,3/2/1986,40,Hue,2/12/2023,8/26/2024,Books,33.82,5,5,Credit Card,4,No
+ORD1120,Hoang An,an.hoang57@example.com,954121267,Male,12/26/1994,32,Hai Phong,2/10/2025,7/19/2026,Home,48.92,1,0,E-Wallet,5,No
+ORD1130,Ngo Quan,quan.ngo23@example.com,,Female,9/13/1983,43,Hai Phong,8/28/2022,9/6/2023,Books,29.27,,5,Cash on Delivery,NA,No
+ORD1106,Pham Giang,giang.pham1@example.com,904786863,Female,2/7/1981,45,Hai Phong,8/1/2024,21/07/2025,Clothing,43.94,1,0,Credit Card,4,No
+ORD1074,DANG AN,an.dang7@example.com,968536153,Male,4/7/1971,55,DA NANG,10/15/2023,5/4/2024,Sports,167.74,2,0,Bank Transfer,3,No
+ORD1159,Hoang Minh,minh.hoang42@example.com,922675289,Male,N/A,,Hue,4/3/2023,7/22/2026,Clothing,54.73,3,-10,Credit Card,5,No
+ORD1006,Dang Hanh,hanh.dang77@example.com,916697848,Female,7/8/1970,56,Can Tho,8/23/2022,6/19/2026,Beauty,69.57,3,0,Cash on Delivery,5,No
+ORD1032,Bui Khoa,khoa.bui73@example.com,996507527,Female,7/8/1979,47,Hai Phong,12/28/2023,3/23/2026,Books,16.91,5,15,Credit Card,4,No
+ORD1178,Ngo Phuong,chi@,925217525,Male,6/18/1998,28,Can Tho,4/29/2022,5/8/2022,Home,96.59,2,-,Credit Card,null,No
+ORD1154,Bui Binh,binh.bui7@example.com,929667066,Male,10/2/1977,N/A,Hai Phong,12/26/2023,8/1/2024,Clothing,43.87,4,0,Cash on Delivery,NA,No
+ORD1128,Le Thao,thao.le71@example.com,925867362,,5/12/1978,48,Can Tho,6/4/2024,7/14/2025,Electronics,703.04,null,5,Credit Card,4,No
+ORD1109,DANG LINH,linh.dang24@example.com,987334270,Female,3/25/1995,31,Hanoi,4/25/2024,6/25/2025,Beauty,51.46,4,0,E-Wallet,2,No
+ORD1076,  ngo son ,son.ngo69@example.com,908932460,Female,7/31/1997,29,Ho Chi Minh,12/24/2023,8/26/2024,Beauty,42.16,1,10,Credit Card,5,TRUE
+ORD1167,Le Hung,hung.le6@example.com,961632945,Female,8/13/2002,24,Hai Phong,5/18/2022,11/12/2022,Home,175.78,5,0,Bank Transfer,1,Yes
+ORD1157,Pham Hanh,hanh.pham76@example.com,N/A,Male,4/5/1995,31,HCM,1/21/2023,10/25/2025,Beauty,33.34,4,0,Cash on Delivery,4,No
+ORD1135,Le Giang,-,925367294,Female,3/1/1998,28,Hue,4/28/2024,5/17/2025,Home,41.14,1,5,E-Wallet,5,No
+ORD1087,Ngo Binh,-,939690784,Female,10/18/1998,28,Ho Chi Minh City,9/11/2023,5/27/2026,Clothing,,4,0,Credit Card,3,No
+ORD1126,Pham Lan,lan.pham66@example.com,988993756,Male,10/9/1990,36,Da Nang,4/20/2025,9/14/2026,Clothing,51.22,1,5,Bank Transfer,2,No
+ORD1015,NGUYEN CHI,chi.nguyen59@example.com,999118384,Male,12/11/1975,51,Can Tho,12/16/2023,6/5/2026,Electronics,809.45,3,0,E-Wallet,1,Yes
+ORD1152,Hoang Hanh,hanh.hoang91@example.com,990352135,Female,10/11/1987,39,Can Tho,11/17/2024,1/6/2025,Sports,85.23,2,0,Cash on Delivery,2,No
+ORD1174,Dang Vy,null,910858994,Female,5/23/1983,43,DA NANG,8/10/2022,4/22/2025,Electronics,402.21,3,15,E-Wallet,4,Y
+ORD1054,Vo Trang,trang.vo8@example.com,964317139,Male,12/16/1970,56,Ho Chi Minh City,4/14/2022,11/9/2026,Books,13.52,2,20,-,4,No
+ORD1149,Nguyen Nam,nam.nguyen43@example.com,906413836,Female,1/27/1992,34,Hue,5/3/2022,2/18/2023,Sports,-49.99,1,0,E-Wallet,,No
+ORD1085,Bui Chi,binh@@example,985289226,Female,7/22/1992,-,Hue,4/24/2022,1/3/2023,Beauty,99999999,2,0,Cash on Delivery,5,Yes
+ORD1016,  tran linh ,linh.tran18@example.com,941182449,Female,6/13/1979,47,Da Nang,12/4/2023,1/23/2025,Sports,164.05,3,10,Credit Card,2,No
+ORD1105,Nguyen Son,son.nguyen37@example.com,962265676,M,11/7/1986,40,,6/14/2022,4/12/2026,Sports,220.52,2,15,Cash on Delivery,5,Yes
+ORD1164,Ngo Linh,linh.ngo62@example.com,931032417,Female,N/A,51,Hanoi,9/24/2023,12/16/2025,Home,156.95,3,-,E-Wallet,5,No
+ORD1165,Bui Hanh,hanh.bui6@example.com,12345,Male,10/12/1976,50,Hai Phong,7/18/2022,wwwww,Sports,95.79,5,5,Credit Card,5,Yes
+ORD1047,Bui Dung,dung.bui22@example.com,940050455,Male,4/27/1989,37,hcmc,26-Oct-22,3/9/2024,Beauty,41.79,2,0,Bank Transfer,4,No
+ORD1021,Nguyen Phuong,phuong.nguyen67@example.com,983561595,-,10/4/1999,27,Hue,9/13/2022,9/26/2026,Books,22.75,4,0,E-Wallet,3,No
+ORD1182,Tran Binh,binh.tran54@example.com,976184723,Male,3/9/2001,25,Can Tho,1/20/2022,9/28/2023,Home,205.27,5,-,Credit Card,2,No
+ORD1136,Ngo Minh,minh.ngo1@example.com,917518636,Male,7/3/1979,47,Hai Phong,10/10/2024,7/11/2025,Books,33.99,null,10,Bank Transfer,5,No
+ORD1028,DANG LAN,lan.dang42@example.com,937556464,Male,9/3/1973,53,,8/21/2024,9/9/2024,CLOTHING,null,3,0,Credit Card,1,No
+ORD1172,NGO SON,-,927985524,Male,8/6/2003,23,Hanoi,5-Jul-22,2/8/2024,Electronics,439.92,100,20,Cash on Delivery,4,No
+ORD1146,Ngo Son,son.ngo22@example.com,952419138,Male,2/12/1970,56,hanoi ,1-Apr-22,4/26/2022,Clothing,19.83,3,5,Credit Card,5,No
+ORD1066,Pham Thao,thao.pham45@example.com,952312432,Female,1/8/1997,29,Hue,11/10/2022,7/14/2026,Electronics,282.86,4,5,E-Wallet,5,No
+ORD1055, LE MINH ,MINH.LE77@EXAMPLE.COM,904228421,Female,8/27/1999,27,Ho Chi Minh City,2/22/2022,18/11/2022,Electronics,418.68,2,10,Cash on Delivery,4,No
+ORD1030,Dang Tuan,tuan.dang51@example.com,931931491,Female,5/22/1995,N/A,Ho Chi Minh City,26-Mar-22,3/6/2024,Beauty,43.13,3,-,Bank Transfer,5,No
+ORD1022,Dang Phuong,phuong.dang87@example.com,929946804,Female,11/14/1982,44,Can Tho,3/7/2023,3/8/2025,Beauty,57.75,3,5,Cash on Delivery,5,No
+ORD1162,Nguyen Chi,chi.nguyen38@example.com,905411526,female,3/21/1977,49,Can Tho,6/3/2022,6/27/2025,Electronics,403.46,5,5,Cash on Delivery,5,No
+ORD1018,Hoang Binh,binh.hoang47@example.com,905331586,Male,11/3/1997,29,Hanoi,11/13/2022,3/11/2024,Clothing,117.5,2,-10,E-Wallet,5,No
+ORD1113,Bui Son,son.bui22@example.com,952287280,Male,7/3/1993,33,Hue,3/11/2022,8/10/2022,Sports,26.4,1,5,Cash on Delivery,2,No
+ORD1144,Dang Linh,linh.dang94@example.com,930316179,Male,null,,Hue,4/23/2022,1/16/2024,Sports,189.3,2,N/A,Cash on Delivery,1,No
+ORD1001,Nguyen Dung,dung.nguyen95@example.com,943321819,Male,-,38,Hai Phong,3/7/2022,5/7/2022,Electronics,313.98,5,10,Cash on Delivery,5,No
+ORD1078,Tran Giang,giang.tran92@example.com,970430305,Male,,43,Da Nang,11/21/2024,1/2/2026,CLOTHING,46.82,1,20,E-Wallet,1,No
+ORD1114,Pham An,an.pham65@example.com,975099770,,4/19/1970,56,Hai Phong,12/25/2024,7/12/2026,Home,23.32,5,15,E-Wallet,1,Yes
+ORD1176,Hoang Thao,thao.hoang22@example.com,982417248,Female,3/22/2004,22,Can Tho,1/10/2023,11/27/2024,CLOTHING,35.99,3,0,E-Wallet,5,No
+ORD1181,Pham Khoa,,923098215,Male,11/24/2001,25,Hai Phong,3/18/2022,4/24/2024,Sports,75.11,5,10,Credit Card,2,No
+ORD1161,Tran Khoa,khoa.tran45@example.com,941006762,Female,7/28/1988,38,Hai Phong,10/6/2024,10/28/2025,Books,24.11,1,20,Cash on Delivery,3,No
+ORD1089,Nguyen Dung,dung.nguyen38@example.com,969632595,Male,7/8/1978,48,Sai Gon,11/23/2022,8/9/2025,Beauty,46.28,3,5,Bank Transfer,5,No
+ORD1091,Do Tuan,tuan.do25@example.com,958416878,Female,7/19/1982,44,Da Nang,6/30/2025,6/13/2026,Beauty,17.74,1,NA,E-Wallet,3,No
+ORD1104,Do Giang,giang.do54@example.com,979087406,,6/1/1981,45,Hue,1/7/2022,3/14/2026,Clothing,75.72,1,5,Credit Card,1,No
+ORD1068,Bui Binh,binh.bui74@example.com,935978207,Female,8/23/1974,52,Can Tho,12/5/2023,5/25/2024,Beauty,60.98,1,0,Cash on Delivery,5,No
+ORD1138,Dang Binh,binh.dang81@example.com,943611037,Male,6/30/1973,53,Hue,9/29/2022,26/01/2026,Clothing,69.54,4,0,E-Wallet,2,No
+ORD1065,  le minh ,minh.le80@example.com,975161369,male,12/18/1987,250,Hanoi,9-Dec-24,2/27/2025,Home,263.75,3,0,Credit Card,2,Yes
+ORD1153,Le Dung,dung.le16@example.com,900323651,Female,2/14/1996,30,Hanoi,4/15/2025,5/1/2026,Electronics,166.35,1,0,Credit Card,5,No
+ORD1020,Do Ngoc,ngoc.do43@example.com,901429401,Male,10/5/1996,30,Can Tho,6/8/2024,5/27/2025,Sports,199.81,4,10,Cash on Delivery,4,No
+ORD1180,Ngo Thao,thao.ngo40@example.com,921044789,Female,7/6/1993,33,HANOI,11/23/2023,4/29/2026,home ,248.94,3,5,Cash on Delivery,5,No
+ORD1008, NGUYEN KHOA ,KHOA.NGUYEN31@EXAMPLE.COM,991171822,Male,8/6/1999,27,Hai Phong,8/31/2024,3/16/2026,Clothing,42.83,5,5,Cash on Delivery,4,No
+ORD1097,Vo Chi,chi.vo57@example.com,947338484,Male,2/28/1976,50,Hue,8/12/2022,1/23/2026,Sports,152.91,2,0,Cash on Delivery,1,No
+ORD1045,Dang Tuan,tuan.dang30@example.com,960576627,Female,8/30/1971,55,Ho Chi Minh City,9/16/2022,7/10/2025,Beauty,$35.22 ,1,20,Bank Transfer,,No
+ORD1149, NGUYEN NAM ,NAM.NGUYEN43@EXAMPLE.COM,906413836,Female,1/27/1992,34,Hue,5/3/2022,2/18/2023,Sports,-49.99,1,0,E-Wallet,,No
+ORD1175,  do giang ,giang.do98@example.com,930965207,Male,4/6/1983,43,Da Nang,6/16/2023,10/20/2025,Home,128.72,1,10,Cash on Delivery,5,No
+ORD1071,Le Giang,giang.le10@example.com,941888059,Male,11/18/1975,51,Hue,5/8/2025,11/16/2025,Clothing,32.04,5,20,Bank Transfer,NA,No
+ORD1134,NGO HANH,hanh.ngo18@example.com,933095849,Male,3/3/1994,32,Hanoi,12/11/2022,10/3/2024,Sports,83.77,5,0,Bank Transfer,1,No
+ORD1027,Hoang Khoa,khoa.hoang56@example.com,970656272,Female,11/30/1997,29,HANOI,12/29/2024,1/25/2025,Home,185.73,1,0,Bank Transfer,NA,No
+ORD1083,Tran Giang,giang.tran58@example.com,927155188,Female,1/10/1983,43,Hai Phong,9/7/2023,7/25/2024,Sports,181.75,2,null,Cash on Delivery,-,No
+ORD1155,Do Phuong,phuong.do62@example.com,901462638,Female,null,45,Da Nang,1/18/2025,2/6/2025,Home,238.94,3,5,E-Wallet,5,No
+ORD1012,Dang Hanh,hanh.dang63@example.com,973602606,Female,11/24/1981,45,N/A,7/20/2024,5/8/2025,home ,-,5,15,Cash on Delivery,4,No
+ORD1117,Tran Binh,binh.tran88@example.com,948902503,Female,5/1/1996,30,Hue,10/23/2022,1/15/2025,Electronics,374.46,5,0,E-Wallet,5,No
+ORD1162,Nguyen Chi,chi.nguyen38@example.com,905411526,female,3/21/1977,49,Can Tho,6/3/2022,6/27/2025,Electronics,403.46,5,5,Cash on Delivery,5,No
+ORD1100,Vo Dung,dung.vo21@example.com,974205493, Male,11/15/1977,49,Ho Chi Minh City,6/5/2025,8/17/2026,Sports,225.81,4,10,Bank Transfer,-,No
+ORD1093,Do Thao,thao.do63@example.com,994705516,Male,3/8/1996,30,Hue,9/23/2023,11/16/2023,Beauty,46.92,5,10,Credit Card,5,No
+ORD1133,Vo Trang,trang.vo70@example.com,907836134,Male,6/13/1971,55,Hanoi,7/10/2024,4/5/2025,Books,35.18,1,5,Cash on Delivery,5,No
+ORD1053,  dang giang ,giang.dang59@example.com,958692617,Female,8/13/1997,29,Ha Noi,4/15/2024,1/26/2025,Electronics,667.71,2,5,E-Wallet,2,No
+ORD1163,Tran Binh,binh.tran43@example.com,933688444,Male,8/27/1980,46,danang,7/16/2022,10/25/2022,Home,180.1,4,0,Credit Card,5,1
+ORD1160,Ngo Hanh,hanh.ngo41@example.com,993917251,Female,9/4/1980,46,Can Tho,12/12/2023,9/26/2025,Clothing,81.8,1,20,,4,No
+ORD1095,Do Hung,hung.do42@example.com,978652785,Female,7/4/1994,32,Hanoi,12/27/2023,11/18/2025,Sports,174.98,3,10,Cash on Delivery,4,Yes
+ORD1068,Bui Binh,binh.bui74@example.com,935978207,Female,8/23/1974,52,Can Tho,12/5/2023,5/25/2024,Beauty,60.98,1,0,Cash on Delivery,5,No
+ORD1017,Nguyen Lan,NA,952427868,Female,6/8/1970,56,Hai Phong,8/18/2022,1/19/2023,electronics,227.42,5,0,Cash on Delivery,5,No
+ORD1060,Do Tuan,tuan.do28@example.com,927315851,Male,3/17/2004,22,Hai Phong,7/25/2023,10/30/2024,Home,256.64,5,10,E-Wallet,1,No
+ORD1125,Dang Thao,thao.dang70@example.com,905891135,Female,6/18/1977,49,Can Tho,6/8/2025,6/30/2025,Beauty,0,4,20,Credit Card,1,No
+ORD1057,Dang Ngoc,ngoc.dang88@example.com,9123,Female,12/12/1972,54,Can Tho,9/16/2022,1/4/2024,Beauty,59.91,5,15,E-Wallet,5,Yes
+ORD1011,Dang Binh,binh.dang94@example.com,951333872,Male,12/4/1988,38,Sai Gon,1/11/2023,8/3/2024,Home,89.95,1,5,Credit Card,2,No
+ORD1092,  do vy ,vy.do52@example.com,980002578,Male,7/2/1990,36,Can Tho,11/2/2022,1/15/2020,electronics,19.46,0,0,E-Wallet,5,Yes
+ORD1124,Bui An,an.bui91@example.com,937416724,Female,11/9/1980,46,Hai Phong,6/2/2023,4/12/2024,Sports,114.44,4,0,Bank Transfer,5,Yes
+ORD1038,  bui vy ,vy.bui38@example.com,903447134,Male,1/14/1998,28,Da Nang,4/22/2025,11/10/2025,Home,52.14,2,15,Cash on Delivery,2,No
+ORD1130,Ngo Quan,quan.ngo23@example.com,,Female,9/13/1983,43,Hai Phong,8/28/2022,9/6/2023,Books,29.27,,5,Cash on Delivery,NA,No
+ORD1145,Vo Son,null,984252410,Male,1/10/1985,41,Can Tho,5/29/2024,3/3/2025,Beauty,13.24,5,15,Bank Transfer,5,No
+ORD1046,Le Phuong,phuong.le10@example.com,974596158,FEMALE,1/18/1987,39,Hanoi,10/11/2023,7/6/2026,Beauty,10.94,1,null,Credit Card,N/A,No
+ORD1041,Le Dung,dung.le43@example.com,NA,Male,2/10/1984,42,Hue,6/1/2023,3/24/2025,Electronics,877.64,4,20,Bank Transfer,5,No
+ORD1115,Le Phuong,phuong.le14@example.com,918233984,null,11/25/1985,41,Hue,7/2/2023,1/15/2020,Electronics,429.79,4,5,Cash on Delivery,4,No
+ORD1036,Nguyen Hanh,hanh.nguyen33@example.com,971167190,Female,10/21/1976,50,,11/2/2022,12/28/2025,Books,7.98,2,0,Cash on Delivery,5,No
+ORD1132,Dang Son,son.dang91@example.com,977219034,Female,6/20/1971,55,Hai Phong,7/17/2023,19/10/2024,Beauty,31.67,4,10,Credit Card,2,No
+ORD1043,Do An,an.do53@example.com,null,Male,10/29/1992,34,NA,7/14/2023,11/10/2025,Home,294.47,2,5,Cash on Delivery,3,No
+ORD1158,Bui Thao,dung example@mail.com,959325250,Female,12/26/1970,56,Ho Chi Minh City,30-Oct-22,2/12/2026,Sports,230.55,1,20,E-Wallet,5,No
+ORD1062,Ngo Minh,minh.ngo77@example.com,910229014,Male,11/16/1989,37,danang,5/18/2024,9/27/2025,Beauty,44.25,3,0,Bank Transfer,2,No
+ORD1170,Bui Linh,linh.bui42@example.com,946913736,Male,3/28/2003,23,hcmc,9/19/2024,3/1/2026,Books,33.74,5,20,E-Wallet,5,No
+ORD1003,Do Chi,chi.do38@example.com,,Female,7/31/1973,53,danang,4/22/2023,11/14/2023,Home,97.83,3,0,Cash on Delivery,4,No
+ORD1184,Tran Chi,chi.tran74@example.com,972181143,Male,6/28/1990,-,,8/30/2023,2/20/2025,Home,NA,2,20,E-Wallet,5,No
+ORD1020,Do Ngoc,ngoc.do43@example.com,901429401,Male,10/5/1996,30,Can Tho,6/8/2024,5/27/2025,Sports,199.81,4,10,Cash on Delivery,4,No
+ORD1102,Hoang Thao,thao.hoang89@example.com,914593327,Male,11/14/1976,50,Hanoi,7/20/2024,8/24/2026,Beauty,38.64,5,5,Credit Card,-,Yes
+ORD1024,Pham Ngoc,ngoc.pham19@example.com,901632870,Female,-,31,Can Tho,5/26/2023,1/29/2024,Home,57.33,4,15,Bank Transfer,5,No
+ORD1131,Bui Hanh,hanh.bui82@example.com,982827422,Male,,42,Hanoi,7/12/2024,4/7/2026,Electronics,799.14,1,5,Bank Transfer,N/A,No
+ORD1129,Tran Lan,lan.tran74@example.com,918255371,Female,10/8/1981,45,Hai Phong,9/29/2024,3/23/2026,home ,88.65,4,NA,Credit Card,5,No
+ORD1119,Dang Trang,trang.dang56@example.com,929619431,Female,9/6/1973,53,danang,3-Jul-23,1/15/2020,Home,219.27,2,15,E-Wallet,2,No
+ORD1035,Le Nam,nam.le39@example.com,908240084,Female,4/14/2001,25,Can Tho,9/16/2022,4/14/2026,Home,48.72,NA,10,Bank Transfer,5,No
+ORD1075,Ngo Quan,quan.ngo1@example.com,910432898,Female,12/26/1988,38,Hue,8/16/2022,3/28/2024,Beauty ,46.62,1,0,-,2,No
+ORD1138,Dang Binh,binh.dang81@example.com,943611037,Male,6/30/1973,53,Hue,9/29/2022,26/01/2026,Clothing,69.54,4,0,E-Wallet,2,No
+ORD1151,Pham Chi,chi.pham18@example.com,991212775,Female,3/27/1988,38,Can Tho,9/5/2022,9/6/2025,Books,38.76,-,5,E-Wallet,2,No
+ORD1058,Dang Vy,N/A,918367365,Female,5/6/1990,36,DA NANG,3/27/2024,5/26/2025,Sports,37.35,4,0,Cash on Delivery,5,No
+ORD1101,Bui Giang,giang.bui42@example.com,930463745,Male,7/19/1983,43,Can Tho,4/7/2025,18/04/2025,Books,27.88,2,0,E-Wallet,3,No
+ORD1094,Ngo Thao,thao.ngo49@example.com,923091307,Female,1/27/1984,NA,Hue,5/7/2024,10/9/2024,Home,213.34,4,10,Credit Card,3,Yes
+ORD1039,Hoang Hanh,hanh.hoang77@example.com,N/A,Female,6/13/1992,34,Hai Phong,1/10/2025,5/30/2026,Home,42.52,1,5,E-Wallet,1,No
+ORD1168,Tran Phuong,-,922999119,Female,12/20/2004,22,Hue,7/26/2022,3/2/2024,Beauty,80.17,4,0,Bank Transfer,0,No
+ORD1121,Dang Linh,linh.dang50@example.com,NA,Female,3/24/1976,50,Da Nang,7/5/2023,3/12/2025,Books,22.26,1,0,Bank Transfer,4,No
+ORD1139,  bui giang ,giang.bui10@example.com,936111554,Male,2/25/1976,50,Hai Phong,2/23/2024,4/25/2026,Clothing,82.37,2,NA,Cash on Delivery,5,No
+ORD1140,Le Hung,hung.le53@example.com,997311219,Female,9/30/2002,24,Hue,2/26/2024,2/19/2025,Home,108.06,2,0,Credit Card,4,Y
+ORD1067,Tran Quan,NA,974490581,female,12/4/1983,43,Hai Phong,8/3/2024,11/8/2025,Electronics,192.67,3,0,Bank Transfer,5,Yes
+ORD1142,Nguyen Thao,thao.nguyen47@example.com,952696582,Male,3/19/2004,22,Ho Chi Minh City,8/22/2024,11/4/2024,Electronics,"590,52",1,0,Credit Card,5,Yes
+ORD1010,Hoang Khoa,khoa.hoang86@example.com,973829973,Female,3/21/1991,35,Can Tho,4/13/2024,10/24/2024,Electronics,222.7,4,0,Bank Transfer,1,No
